@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Localizar - Conselho Tutelar</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" type="image/x-icon" href="/favicon.png">
+  <style>
+    /* Estilo para garantir que o mapa tenha um tamanho */
+    #map {
+      height: 400px;
+      width: 100%;
+      border-radius: 8px;
+      margin-top: 20px;
+    }
+    .map-container {
+      width: 100%;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <h1 class="logo">Conselho Tutelar</h1>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="denuncia.html">Denúncia</a>
+        <a href="localizar.html">Localizar</a>
+        <a href="recursos.html">Recursos</a>
+        <a href="faq.html">FAQ</a>      
+        <a href="agente-login.html">Agente</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Encontre o Conselho Tutelar mais próximo</h2>
+    <p class="intro-text">Use sua localização para visualizar os Conselhos Tutelares em sua região.</p>
+    <div class="map-container">
+      <div id="map"></div>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 - Projeto de Extensão Conselho Tutelar</p>
+  </footer>
+  <script src="js/script.js" defer></script>
+</body>
+</html>

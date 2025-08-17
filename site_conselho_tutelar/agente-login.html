@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Agente</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/agente.css">
+  <link rel="icon" type="image/x-icon" href="/favicon.png">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <header>
+    <div class="header-container">
+      <h1 class="logo">Conselho Tutelar</h1>
+      <nav class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="denuncia.html">Denúncia</a>
+        <a href="localizar.html">Localizar</a>
+        <a href="faq.html">FAQ</a>
+        <a href="recursos.html">Recursos</a>
+        <a href="agente-login.html">Agente</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="login-container">
+      <h2>Acesso Restrito</h2>
+      <p>Apenas para Agentes do Conselho Tutelar</p>
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="username">Usuário</label>
+          <input type="text" id="username" name="username" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Senha</label>
+          <input type="password" id="password" name="password" required>
+        </div>
+        <button type="submit" class="btn">Entrar</button>
+      </form>
+      <div id="login-status"></div> </div>
+  </main>
+
+  <footer>
+    <p>© 2025 - Projeto de Extensão Conselho Tutelar</p>
+  </footer>
+</body>
+</html>
